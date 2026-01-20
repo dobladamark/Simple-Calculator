@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ACT 1 DOBLADA BSIT1-2A/1.0.0": {
+        "runtime": {
+          "ACT 1 DOBLADA BSIT1-2A.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ACT 1 DOBLADA BSIT1-2A/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

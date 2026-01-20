@@ -1,0 +1,17 @@
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\bin\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.exe
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\bin\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.deps.json
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\bin\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.runtimeconfig.json
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\bin\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.dll
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\bin\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.pdb
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT_1_DOBLADA_BSIT1_2A.Form1.resources
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.csproj.GenerateResource.cache
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.GeneratedMSBuildEditorConfig.editorconfig
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.AssemblyInfoInputs.cache
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.AssemblyInfo.cs
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.csproj.CoreCompileInputs.cache
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.dll
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\refint\ACT 1 DOBLADA BSIT1-2A.dll
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.pdb
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT 1 DOBLADA BSIT1-2A.genruntimeconfig.cache
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ref\ACT 1 DOBLADA BSIT1-2A.dll
+C:\My Files\Programming\CSharp\School Projects\ACT 1 DOBLADA BSIT1-2A\ACT 1 DOBLADA BSIT1-2A\obj\Debug\net10.0-windows\ACT_1_DOBLADA_BSIT1_2A.Properties.Resources.resources
